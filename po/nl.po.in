@@ -2283,6 +2283,12 @@ msgstr "paard"
 msgid "Truck"
 msgstr "Vrachtwagen"
 
+msgid "destination set to"
+msgstr "bestemming ingesteld op"
+
+msgid "no destination"
+msgstr "geen bestemming"
+
 #. Strings from android/res/values/strings.xml
 #. Android resource: @strings/yes
 msgid "Yes"

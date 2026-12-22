@@ -2241,6 +2241,12 @@ msgstr ""
 msgid "Truck"
 msgstr ""
 
+msgid "destination set to"
+msgstr ""
+
+msgid "no destination"
+msgstr ""
+
 #. Strings from android/res/values/strings.xml
 #. Android resource: @strings/yes
 msgid "Yes"
