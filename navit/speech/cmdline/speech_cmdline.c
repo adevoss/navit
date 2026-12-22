@@ -40,6 +40,7 @@
 
 struct speech_priv {
     int active;
+    char *name;
     char *cmdline;
     char *cmdline_tts;
     char **play;
@@ -527,6 +528,11 @@ static struct speech_priv *speechd_new(struct speech_methods *meth, struct attr 
 
     if ((attr = attr_search(attrs, attr_data_tts)))
         this->cmdline_tts = g_strdup(attr->u.str);
+
+    attr = attr_search(attrs, attr_name);
+    if (!attr)
+        return NULL;
+    this->name = g_strdup(attr->u.str);
 
     if ((attr = attr_search(attrs, attr_sample_dir)))
         this->sample_dir = g_strdup(attr->u.str);
